@@ -2,11 +2,13 @@
 
 从实际需求划定职责、使用前提和验收结果。优先复用现有能力。新增层次或兼容分支应解决具体问题。能自动判定的硬性规则用代码或自动检查保障。
 
-## 按本次决策选读同目录指南
+## 按本次决策选读
 
-- 立项、需求范围、可行性、选型与部署成本 → `project-architecture-planning.md`
-- 新建项目、模块边界、仓库、第三方源码、入库资产与公共契约 → `project-architecture-repo.md`
-- 工作流与工具设计（含 CLI）、工程规范与交接 → `project-architecture-workflow.md`
-- 插件、扩展、宿主接入、回环服务与自更新 → `project-architecture-plugins.md`
-- 构建与环境配置、依赖管理、门禁设计、CI 与发布 → `project-architecture-ops.md`
-- 编写、审查文档或改动影响 README、使用、开发、部署说明或 PRD → `project-architecture-docs.md`
+以下路径相对于本文所在目录。
+
+- 立项、需求范围、可行性、威胁模型、第三方登录/授权、选型、容量、共享缓存与部署成本 → `project-architecture/planning.md`
+- 确定界面操作、反馈与恢复方式 → `design-guides.md`
+- 新建项目、模块边界、仓库、项目参考资料、第三方源码、入库资产与公共契约 → `project-architecture/repo.md`
+- 插件、扩展、宿主接入与回调、回环服务与自更新 → `project-architecture/plugins.md`
+- 构建与环境配置、依赖管理、门禁设计、CI、部署与发布（含凭证）、服务、授权或域名迁移 → `project-architecture/ops.md`
+- 接手项目、重构收尾、工程规范与交接，编写或审查项目文档，或改动影响文档（含问题与待办、需求与设计、功能清单及迁移说明） → 按任务选读 `project-architecture/docs.md`
