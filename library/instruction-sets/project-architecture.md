@@ -11,4 +11,4 @@
 - 新建项目、模块边界、仓库、项目参考资料、第三方源码、入库资产与公共契约 → `project-architecture/repo.md`
 - 插件、扩展、宿主接入与回调、回环服务与自更新 → `project-architecture/plugins.md`
 - 构建与环境配置、依赖管理、门禁设计、CI、部署与发布（含凭证）、服务、授权或域名迁移 → `project-architecture/ops.md`
-- 接手项目、重构收尾、工程规范与交接，编写或审查项目文档，或改动影响文档（含问题与待办、需求与设计、功能清单及迁移说明） → 按任务选读 `project-architecture/docs.md`
+- 确定或变更需求、接手项目、重构收尾、工程规范与交接，编写或审查项目文档，或改动影响文档（含产品设计、变更日志、问题与待办及迁移说明） → 按任务选读 `project-architecture/docs.md`
