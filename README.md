@@ -1,6 +1,6 @@
 # agent-conduct
 
-这里收录了我日常用的大部分 Agent 指令。
+这里收录了我日常用的大部分 [Agent 指令](library/instructions.md)。
 
 欢迎一起讨论。想反馈问题、分享经验或修订指令，可以参考[如何提交 Issue 和 PR](CONTRIBUTING.md)。
 
@@ -17,7 +17,9 @@
 
 我用 [Magpie](https://github.com/yetone/magpie) 把同一份入口同步给多个 Agent。专项指南留在本机，供 Agent 按需读取。
 
-先在 Magpie 的「资源库 → 指令」里确认共享范围。给 Agent 开启共享时，**如果只启用了一套指令，Magpie 会自动把这套指令分给它。** 启用了多套时，Magpie 会让你选一套。
+先在 Magpie 的「资源库 → 指令」里确认共享范围。如果要修改已启用的指令集，先展开它，确认选中的 Agent 都需要这次改动。**保存时，Magpie 会把改动同步给这些 Agent。**
+
+给 Agent 开启共享时，如果只启用了一套指令，Magpie 会自动把这套指令分给它。启用了多套时，Magpie 会让你选一套。
 
 1. 把仓库里的 [instruction-sets](library/instruction-sets/) 整个目录复制到 `~/.config/magpie/library/` 下，保留子目录结构。已有同名文件时先对照合并。
 2. 把 [instructions.md](library/instructions.md) 的内容合并到选定的指令集里。如果指南放在别处，把「按需读取」里的路径改成 Agent 能访问的实际目录。
@@ -25,9 +27,9 @@
 
 新开一个会话，用下面的问题检查配置。
 
-> 按你的日常约定，改写一篇文章前该读哪份指南？请打开它，贴出第一段。
+> 按你的日常约定，改写一篇文章前该读哪份指南？请打开它，列出实际读取的完整文件路径，并贴出正文第一段。
 
-检查 Agent 是否实际读取了你放置的 `writing.md`，返回的第一段应以「先看作者想说什么」开头。
+对照你放置的 `writing.md`，检查 Agent 实际读取的路径和返回的首段是否与本机文件一致。
 
 ---
 
