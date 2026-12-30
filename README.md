@@ -1,8 +1,6 @@
 # agent-conduct
 
-这里收录了我日常用的大部分 Agent 指令。我希望把需求说清楚之后，Agent 能主动核实情况、完成任务并验证结果，遇到需要我拿主意的事再来问我。
-
-[共享入口](library/instructions.md)里有「用英语思考，中文回答」这样的日常约定，也列出了 Agent 做不同任务时该读的指南。你可以直接从[视觉与交互设计](library/instruction-sets/design-guides.md)或[写作与交流](library/instruction-sets/writing.md)里挑几条自己用得上的指令。
+这里收录了我日常用的大部分 Agent 指令。
 
 欢迎一起讨论。想反馈问题、分享经验或修订指令，可以参考[如何提交 Issue 和 PR](CONTRIBUTING.md)。
 
